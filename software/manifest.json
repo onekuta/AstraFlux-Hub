@@ -1,12 +1,12 @@
 {
   "manifestVersion": "1.4.1",
   "channel": "release",
-  "appVersion": "1.1.4",
-  "buildTimeCode": "26.10.26",
-  "buildDate": "2026-10-26",
-  "appDownloadUrl": "https://gitee.com/Kutaze/astra-flux-hub/releases/download/v1.1.4/AstraFlux-HUB_Setup_v1.1.4.exe",
-  "appChangelog": "1. 【问题修复】键盘性能触发重构（高性能模式绑定实时数据，防重启重置RT）；修复选中按键反向覆盖与多选连锁篡改。\n2. 【核心解耦】配置切换与物理轴体解耦，单键触发参数随配置切换，轴体装配与霍尔校准全局锁定，切配置绝不重复校准。\n3. 【配置导入导出】重构配置导出引擎，单键特调（AP/RT/死区/混轴/改键/灯光/高级键）100% 随文件保存与还原。\n4. 【校准系统大修】校准三状态重构（未校准白底红字、已校准蓝底、当次完成绿底），根治页面闪烁与采样迟钝。\n5. 【混轴与轴体库】结合 PCB 探针隔离出厂轴体与官方鉴权轴体，开放全轴体库支持；方向键轴体排版修复。\n6. 【新特性】全配列轴体标识主题色统一；杜绝虚假品牌套用，未独立适配硬件统一规范为客制化方案。\n7. 【开源纯净化】全面去官方化与过度捆绑，水印升级为 AstraFlux，文案安全化。\n8. 【探针工具升级】PCB 独立探针升级至 v1.5.6，支持独立检索对应轴体库数据；补齐三语多语言与 FN 层按键穿透机制。",
+  "appVersion": "1.1.7",
+  "buildTimeCode": "26.11.01",
+  "buildDate": "2026-11-01",
+  "appDownloadUrl": "https://gitee.com/Kutaze/astra-flux-hub/releases/download/v1.1.7/AstraFlux-HUB_Setup_v1.1.7.exe",
+  "appChangelog": "1. 【机型适配】新增 66 键分裂空格（Su66 Max）与 SF60 等机型支持：分裂空格可在「整空格 / 拆分空格」间切换，空格五灯独立可控。\n2. 【轴体库】取消内置品牌轴体库，改为以机型配置文件为准；无配置文件的键盘默认展示全轴体库并给出提示。\n3. 【界面优化】修复键帽文字对比度、空格灯珠圆角、设备卡片排版等多处显示问题。\n4. 【其他】修复了多处出现的一些 bug（灯光右键取消、快捷指令默认宏、SF60 配列误判等）。",
   "appForceUpdate": false,
-  "appFileSize": "93.6 MB",
-  "updatedAt": "2026-10-26T09:45:02.134Z"
+  "appFileSize": "94.6 MB",
+  "updatedAt": "2026-11-01T13:01:52.659Z"
 }
