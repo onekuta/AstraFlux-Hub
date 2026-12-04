@@ -2,7 +2,11 @@ const fs = require('fs');
 const path = require('path');
 const https = require('https');
 
-const ACCESS_TOKEN = '33d0785503ae9d65d80a59766521c23f';
+const ACCESS_TOKEN = process.env.GITEE_TOKEN || '';
+if (!ACCESS_TOKEN) {
+  console.error('Missing GITEE_TOKEN environment variable.');
+  process.exit(1);
+}
 const OWNER = 'kutaze';
 const REPO = 'astra-flux-hub';
 const TAG = 'v1.1.3';
