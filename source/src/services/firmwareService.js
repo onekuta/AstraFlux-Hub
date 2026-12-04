@@ -8,7 +8,7 @@
  */
 
 const OFFICIAL_API_BASE = 'https://api.sparklinkplayjoy.com/api/v1';
-const OFFICIAL_API_KEY = '860DE3DB584158536BC89030D8640E29';
+const OFFICIAL_API_KEY = import.meta.env?.VITE_OFFICIAL_API_KEY || '';
 
 // 官方原厂固件渠道与支持门户 (供用户备用手动下载)
 export const VENDOR_FIRMWARE_CHANNELS = [
@@ -92,10 +92,7 @@ export async function checkKeyboardFirmwareUpdate({
 
     const res = await fetch(apiUrl, {
       method: 'GET',
-      headers: {
-        'Xs-API-Key': OFFICIAL_API_KEY,
-        'Accept': 'application/json',
-      },
+      headers: { 'Accept': 'application/json', ...(OFFICIAL_API_KEY ? { 'Xs-API-Key': OFFICIAL_API_KEY } : {}) },
       signal: controller.signal,
     });
     clearTimeout(timeoutId);
