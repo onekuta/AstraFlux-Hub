@@ -451,9 +451,7 @@ class AxisService {
       const url = `https://api.sparklinkplayjoy.com/api/v1/getAxisListV3?board_id=${bId}&vid=${v}&pid=${p}&t=${Date.now()}`;
       
       const resp = await fetch(url, {
-        headers: {
-          'Xs-API-Key': '860DE3DB584158536BC89030D8640E29',
-        },
+        headers: (import.meta.env?.VITE_OFFICIAL_API_KEY ? { 'Xs-API-Key': import.meta.env.VITE_OFFICIAL_API_KEY } : {}),
         signal: controller.signal,
       });
       clearTimeout(timeoutId);
