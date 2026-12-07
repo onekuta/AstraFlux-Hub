@@ -1,12 +1,12 @@
 {
   "manifestVersion": "1.4.1",
-  "libVersion": "2026.11.01.1",
+  "libVersion": "2026.12.07.1",
   "libDownloadUrl": "https://gitee.com/kutaze/astra-flux-hub/raw/main/database/device_database.spkdb",
   "axisDownloadUrl": "https://gitee.com/kutaze/astra-flux-hub/raw/main/database/axis_database.json",
   "githubDownloadUrl": "https://github.com/onekuta/AstraFlux-Hub/raw/main/database/device_database.spkdb",
   "githubAxisDownloadUrl": "https://github.com/onekuta/AstraFlux-Hub/raw/main/database/axis_database.json",
   "totalDevices": 624,
   "totalAxes": 286,
-  "libChangelog": "修复了一些bug,添加了su66max等分裂空格原生兼容包（需更新软件）",
-  "updatedAt": "2026-11-01T12:09:05.230Z"
+  "libChangelog": "新增适配星瞳磁轴的支持",
+  "updatedAt": "2026-12-07T18:36:37.028Z"
 }
