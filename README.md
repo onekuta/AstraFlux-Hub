@@ -2,7 +2,7 @@
 
 <img src="logo/AstraFlux-Logo.png" alt="AstraFlux-HUB Logo" width="110" height="110" />
 
-# AstraFlux-HUB (星流外设控制中心)
+# AstraFlux-HUB 
 ### 通用磁轴与电竞外设开源控制中心 · 8000Hz 超高回报率 · 0.01mm 动态 Rapid Trigger · WebHID 纯净直连
 
 **面向磁轴键盘与极速电竞外设打造的第三方现代化桌面控制中枢，支持热插拔即用、毫秒级调校与全量云端设备库。**
