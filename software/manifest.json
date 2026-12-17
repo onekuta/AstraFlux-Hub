@@ -1,12 +1,20 @@
 {
   "manifestVersion": "1.4.1",
+  "appVersion": "1.2.0",
+  "buildTimeCode": "26.12.07",
+  "buildDate": "2026-12-07",
   "channel": "release",
-  "appVersion": "1.1.7",
-  "buildTimeCode": "26.11.01.2",
-  "buildDate": "2026-11-01-2",
-  "appDownloadUrl": "https://gitee.com/Kutaze/astra-flux-hub/releases/download/v1.1.7/AstraFlux-HUB_Setup_v1.1.7.exe",
-  "appChangelog": "1. 【机型适配】新增 66 键分裂空格（Su66 Max）与 SF60 等机型支持：分裂空格可在「整空格 / 拆分空格」间切换，空格五灯独立可控。\n2. 【轴体库】取消内置品牌轴体库，改为以机型配置文件为准；无配置文件的键盘默认展示全轴体库并给出提示。\n3. 【轴体库】修复江湾库里南轴品牌与行程显示异常（曾错误显示为 WuqueStudio / 3.53mm）。\n4. 【多语言】补全近期新增功能的英文与日文文案：空格布局、硬件校准、快捷指令、更新中心等。\n5. 【更新中心】修复同版本重打包时误报「发现新版本」的问题，改为读取安装包真实构建码判定。\n6. 【界面优化】修复键帽文字对比度、空格灯珠圆角、设备卡片排版等多处显示问题。\n7. 【其他】修复了多处出现的一些 bug",
+  "prerelease": false,
+  "appDownloadUrl": "https://ghfast.top/https://github.com/onekuta/AstraFlux-Hub/releases/download/v1.2.0/AstraFlux-HUB_Setup_v1.2.0.exe",
+  "cdnDownloadUrl": "https://ghfast.top/https://github.com/onekuta/AstraFlux-Hub/releases/download/v1.2.0/AstraFlux-HUB_Setup_v1.2.0.exe",
+  "githubDownloadUrl": "https://github.com/onekuta/AstraFlux-Hub/releases/download/v1.2.0/AstraFlux-HUB_Setup_v1.2.0.exe",
+  "appReleaseUrl": "https://github.com/onekuta/AstraFlux-Hub/releases/tag/v1.2.0",
+  "appChangelog": "1. 【UI 重塑与外观中心】升级液态玻璃 2.0 / 纯净实色 / 紧凑专业三大风格，新增 5 套内置主题、多字体与主题导入导出；首装默认浅色液态玻璃 2.0 + 晨雾极光码动态壁纸，同步焕新无高光纯双色胶囊 Logo。\n2. 【动态壁纸全支持】内置 22 套 WebGL / Canvas / SVG 动态壁纸，支持导入本地图片与 MP4/WebM 视频壁纸及后台省电休眠。\n3. 【跟随软件切板载】新增 Rust 原生前台监测引擎（astraflux-watcher.exe），切入游戏/应用秒级切换对应板载配置，支持桌面自动回退。\n4. 【通知引擎与物理动效】自研液态玻璃桌面通知与锁定键 OSD（全屏防挤出）；全面升级软件动效与全站悬浮安全三角交互。\n5. 【独立更新提醒与校准稳定性】独立顶栏更新按钮支持悬浮简写日志与一键直更新；轴体校准聚焦飞移引导与防卡死保险丝；RT 稳定性 1~15 级档位与 0.10mm 隐藏防误触死区。\n6. 【界面精修与底层修复】修复灯光调色盘边框断层与尺寸溢出、清理死区页假开关、配置库导入去重冲突检测及独立探针 v1.7.0 过滤非键盘外设。",
   "appForceUpdate": false,
-  "appFileSize": "94.6 MB",
-  "updatedAt": "2026-11-01T13:52:28.200Z"
+  "appFileSize": "94.49 MB",
+  "setupSha256": "ece60315beca2554f6293f3a90b5b46e053900a966eabe755166f37857b2e3b8",
+  "libVersion": "2026.12.07.1",
+  "libDownloadUrl": "https://gitee.com/Kutaze/astra-flux-hub/raw/main/database/device_database.spkdb",
+  "totalDevices": 638,
+  "updatedAt": "2026-12-17T11:16:00.000Z"
 }

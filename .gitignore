@@ -43,7 +43,9 @@ installers/**/*.exe
 软件本体/
 UPDATE_WORKFLOW_RULES.md
 *SOP*.md
-docs/
+docs/*
+!docs/index.html
+!docs/assets/
 开发者云端发布工具/
 项目文档/
 旧版本存档/

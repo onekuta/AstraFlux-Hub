@@ -42,24 +42,8 @@
   <g>
     <!-- 上流线：平滑圆角胶囊 (左前探) -->
     <rect x="120" y="184" width="224" height="64" rx="32" ry="32" fill="url(#stream_top)" />
-    <!-- 上流线纯白导流高光槽 -->
-    <path 
-      d="M 130 210 C 130 196 170 196 324 196" 
-      stroke="#FFFFFF" 
-      stroke-width="7" 
-      stroke-linecap="round" 
-      opacity="0.9" 
-    />
 
     <!-- 下流线：向右错位并排流线 (右后随) -->
     <rect x="168" y="264" width="224" height="64" rx="32" ry="32" fill="url(#stream_bot)" />
-    <!-- 下流线纯白导流高光槽 -->
-    <path 
-      d="M 178 290 C 178 276 218 276 372 276" 
-      stroke="#FFFFFF" 
-      stroke-width="7" 
-      stroke-linecap="round" 
-      opacity="0.9" 
-    />
   </g>
 </svg>
